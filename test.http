@@ -1,0 +1,36 @@
+###  Get All Restaurants
+GET http://localhost:3001/restaurants
+
+UPDATE http://localhost:3001/restraunt 
+
+###  Place an Order
+POST http://localhost:3002/order
+Content-Type: application/json
+
+{
+  "restaurantId": 2,
+  "items": ["Pizza", "Burger"],
+  "customer": "Priya"
+}
+
+
+###  Make a Payment Request
+POST http://localhost:3004/pay
+Content-Type: application/json
+
+{
+  "orderId": 1,
+  "amount": 25.99,
+  "method": "Credit Card"
+}
+
+
+###  Track Delivery
+POST http://localhost:3003/delivery
+Content-Type: application/json
+
+{
+  "orderId": 1,
+  "driver": "Rahul",
+  "estimatedTime": "25 minutes"
+}
